@@ -28,7 +28,3 @@ The program includes multiple functions, each with a specific role:
 5. **save_csv(df, filename):** Saves the modified DataFrame to a new CSV file.  
 
 These functions are tested in `test_project.py` using `pytest` to ensure that each performs as expected.
-
-#### How to Run
-1. Open a terminal in the project folder.  
-2. Run the program with:  
