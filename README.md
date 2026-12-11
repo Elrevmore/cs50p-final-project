@@ -21,7 +21,7 @@ The CSV Analysis Tool is a Python program designed to make working with CSV file
 
 #### Key Functions
 The program includes multiple functions, each with a specific role:
-1. **load_csv(filename):** Loads the CSV file into a pandas DataFrame.
+1. **load_csv(filename):**
 2. **summarize_data(df):** Prints statistics for numeric and categorical columns.
 3. **fill_missing(df):** Fills missing numeric values with the mean and text values with "N/A".
 4. **filter_rows(df, column, operator, value):** Returns a filtered DataFrame based on user-specified conditions.
